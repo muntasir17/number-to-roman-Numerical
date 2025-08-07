@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number to Roman Numerical </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="m-0 p-0 bg-gradient-to-br from-blue-100 to-indigo-100 min-h-screen flex items-center justify-center">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body {
+font-family: "Poppins", sans-serif;
+}
+.input-no-spinner::-webkit-outer-spin-button,
+.input-no-spinner::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+</style>
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch -->
+
+
+<div class="conta bg-white border border-gray-200 shadow-xl rounded-2xl p-10 w-[380px] max-w-md mx-auto text-center transition-all duration-300 hover:shadow-2xl">
+<h2 class="text-3xl font-extrabold text-gray-900 mb-6 tracking-tight">🔢 Convert Number to Neumerical</h2>
+<div class="mb-6 text-left">
+<label for="numberInput" class="block text-sm font-medium text-gray-700 mb-2">Enter Number</label>
+<div class="relative">
+<input type="number" placeholder="e.g. 42" class="input-no-spinner inp w-full px-4 py-3 text-lg border border-gray-300 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition duration-200"/>
+<span class="absolute right-4 top-1/2 transform -translate-y-1/2 text-gray-400 text-xl">#</span>
+</div>
+</div>
+<button class="btn w-full bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 text-white py-3 rounded-xl font-semibold text-lg shadow-md hover:shadow-lg hover:scale-[1.02] transition-all duration-300 ease-in-out cursor-pointer">✨ Convert</button>
+<div class="mt-8">
+<h1 id="resultDisplay" class="text-2xl font-bold text-black"></h1>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
